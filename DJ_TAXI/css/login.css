@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: hsl(206, 87%, 76%);
+  color: #fff;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+  background-attachment: fixed;
+}
+
+.container {
+  margin-top: 6rem;
+  margin-left: 20rem;
+  padding: 20px;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  width: 40rem;
+  -webkit-border-radius: 2rem;
+  -moz-border-radius: 2rem;
+  -ms-border-radius: 2rem;
+  -o-border-radius: 2rem;
+}
+
+/* Login Page Specific Styles */
+.auth-box {
+  max-width: 500px;
+  margin: 0 auto;
+  border-radius: 15px;
+  padding: 40px;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h2 {
+  color: black;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.auth-header p {
+  color: black;
+  font-size: 1.1rem;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: black;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #1a2a6c;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  background: #fff;
+  color: brown;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.form-options label {
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-options a {
+  color: black;
+  text-decoration: none;
+}
+
+.form-options a:hover {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+button {
+  background: linear-gradient(red);
+  color: white;
+  border: none;
+  padding: 16px;
+  width: 100%;
+  font-size: 1.2rem;
+  border-radius: 8px;
+}
+
+button:hover {
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(#fdbb2d);
+}
+
+.form-footer {
+  text-align: center;
+  margin-top: 25px;
+  color: black;
+  font-size: 1.1rem;
+}
+
+.form-footer a {
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.form-footer a:hover {
+  text-decoration: underline;
+}

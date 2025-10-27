@@ -1,0 +1,75 @@
+header {
+  background: rgba(0, 0, 0, 1);
+  padding: 15px 30px;
+  width: 97%;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  background-attachment: fixed;
+  /* -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px; */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bus-icon {
+  font-size: 0.8rem;
+  background-color: white;
+  padding-top: 2px;
+  padding-bottom: -2px;
+  border-radius: 10%;
+  -webkit-border-radius: 10%;
+  -moz-border-radius: 10%;
+  -ms-border-radius: 10%;
+  -o-border-radius: 10%;
+}
+
+.bus-icon02 {
+  font-size: 4.5rem;
+}
+
+.logo h1 {
+  font-size: 1.8rem;
+  color: #f39c12;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+
+  /* &.about01 {
+       font-size: 24px;
+    } */
+
+  /* &span {
+        font-size: 5px;
+    } */
+}
+
+nav a:hover {
+  background: #3498db;
+  text-decoration: none;
+}
+
+nav a.active {
+  background: #3498db;
+}

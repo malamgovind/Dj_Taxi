@@ -1,0 +1,36 @@
+h2 {
+  text-align: center;
+}
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+input[type="number"] {
+  width: 70px;
+}
+.book-btn {
+  padding: 6px 12px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.back-button {
+  text-align: center;
+  margin-top: 30px;
+}
+.back-button a {
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 4px;
+}

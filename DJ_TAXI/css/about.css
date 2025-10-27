@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: hsl(206, 87%, 76%);
+  /* background:#50c10a; */
+  /* color: #ffffff; */
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+  background-attachment: fixed;
+}
+
+.container {
+  max-width: 900px;
+  /* margin: 40px auto; */
+  margin-left: 10rem;
+  margin-top: 8rem;
+  padding: 0 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h2,
+h3,
+h4 {
+  color: #1a1a1a;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2.2rem;
+  border-bottom: 3px solid #4caf50;
+  padding-bottom: 8px;
+}
+
+h3 {
+  font-size: 1.6rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.about .peregraph {
+  background-color: #f9f9f9;
+  border-left: 5px solid #4caf50;
+  padding: 15px 20px;
+  margin-bottom: 40px;
+  font-style: italic;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.feature-box {
+  background: #e8f5e9;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.feature-box:hover {
+  background-color: #c8e6c9;
+}
+
+.feature-box h4 {
+  color: #388e3c;
+}
+
+.team-members {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.member {
+  background-color: #f1f8e9;
+  border-radius: 10px;
+  padding: 25px 20px;
+  width: 250px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+.member:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.member h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+.member h4 {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.member p {
+  font-style: italic;
+  color: #555;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: hsl(206, 87%, 76%);
+  color: #ffffff;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+  background-attachment: fixed;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 6rem;
+}
+
+/* Home Page Specific Styles */
+.hero {
+  text-align: center;
+  height: 25rem;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  background: rgba(0, 0, 0, 0.6);
+  background: url(../img/hero02.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center bottom;
+  /* opacity: 0.7; */
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #f10f0f;
+  text-transform: uppercase;
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: black;
+}
+
+.search-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.search-box h3 {
+  color: #1a2a6c;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.search-btn {
+  width: 100%;
+  margin-top: 2rem;
+  padding: 16px;
+  font-size: 1.2rem;
+  background: linear-gradient(#b21f1f);
+  color: white;
+}
+
+.search-btn:hover {
+  background: linear-gradient(#fdbb2d);
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+  background-color: red;
+  border-radius: 10px;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #1a2a6c;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #1a2a6c;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  background: #fff;
+  color: #333;
+}
